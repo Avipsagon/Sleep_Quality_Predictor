@@ -96,6 +96,10 @@ Sleep_Quality_Predictor/
 - Provide more detailed sleep-related insights and recommendations.
 - Enhance the application with additional visualizations.
 
+## 🌐 Live Demo
+
+Check out the live application here: [Sleep Quality Predictor](https://sleepqualitypredictor-vyxdrwpnefixif8yw9tfzl.streamlit.app/)
+
 ## 👩‍💻 Project Purpose
 
 This project was developed as part of an academic Machine Learning project to understand data preprocessing, exploratory data analysis, feature selection, model development, evaluation, and deployment of a Machine Learning-based web application.
